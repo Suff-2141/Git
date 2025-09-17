@@ -1,0 +1,4 @@
+Hello Git!
+
+This is my first file to test Git in VS Code.
+Git will track every change I make to this file.
